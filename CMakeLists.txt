@@ -33,6 +33,7 @@ if(NOT CONFIG STREQUAL "default")
     
     # Verify the config file exists
     if(NOT EXISTS "${CONFIG_FILE}")
+        message ( STATUS " Try these commands:\ncmake -B build -DCONFIG=wayland\ncmake --build build -j$(nproc) \n./build/bin/lvglsim" )
         message(FATAL_ERROR "Config file not found: ${CONFIG_FILE}")
     endif()
     

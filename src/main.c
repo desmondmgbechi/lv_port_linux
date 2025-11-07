@@ -29,6 +29,7 @@
 #include "src/lib/driver_backends.h"
 #include "src/lib/simulator_util.h"
 #include "src/lib/simulator_settings.h"
+#include "demos_test_tht/my_demo1.h"
 
 /* Internal functions */
 static void configure_simulator(int argc, char **argv);
@@ -150,8 +151,10 @@ int main(int argc, char **argv)
 #endif
 
     /*Create a Demo*/
-    lv_demo_widgets();
-    lv_demo_widgets_start_slideshow();
+    // lv_demo_widgets();
+    // lv_demo_widgets_start_slideshow();
+    lv_demo1_tht ();
+
 
     /* Enter the run loop of the selected backend */
     driver_backends_run_loop();
